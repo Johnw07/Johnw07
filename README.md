@@ -37,8 +37,8 @@ Desenvolvedor com base em desenvolvimento web, mobile e automações com Python,
 ### 📊 Estatísticas do GitHub
 
 <div align="left">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Johnw07&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnw07&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e"/>
 </div>
 
 ---
@@ -48,5 +48,3 @@ Desenvolvedor com base em desenvolvimento web, mobile e automações com Python,
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaowmt/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
 
-
-          
