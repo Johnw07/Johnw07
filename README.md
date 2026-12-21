@@ -45,6 +45,6 @@ Desenvolvedor com base em desenvolvimento web, mobile e automações com Python,
 
 ### 📫 Onde me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaowmt/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-washington-mendes-57a6a3297)
+[![Discord](https://img.shields.io/badge/Discord-canelas%2E-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
 
