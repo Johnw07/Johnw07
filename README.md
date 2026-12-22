@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f6feb,100:2ea043&text=Jo%C3%A3o%20Washington&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Front-end%20%26%20Educador%20F%C3%ADsico&descSize=20&descAlignY=58&animation=fadeIn" alt="João Washington — Desenvolvedor Front-end & Educador Físico" />
+# 👋 João Washington
+### Desenvolvedor Front-end & Educador Físico
 
 <a href="https://portifolio-nbo3.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Ol%C3%A1%2C+eu+sou+o+Jo%C3%A3o+Washington+%F0%9F%91%8B;Construo+interfaces+com+React+e+Next.js;Automatizo+coisas+com+Python;Treino+pessoas+e+tamb%C3%A9m+treino+c%C3%B3digo+%F0%9F%92%AA" alt="Apresentação animada" />
@@ -95,16 +96,11 @@ Sou do **Rio de Janeiro** e vivo na interseção entre **tecnologia e performanc
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Johnw07&show_icons=true&theme=github_dark&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&include_all_commits=true" alt="Estatísticas do GitHub de Johnw07" />
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnw07&layout=compact&theme=github_dark&hide_border=true&title_color=58a6ff&text_color=8b949e&langs_count=8" alt="Linguagens mais usadas" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Johnw07&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=2ea043&currStreakLabel=58a6ff" alt="Sequência de contribuições" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Johnw07&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true" alt="Gráfico de atividade" />
 
 </div>
 
@@ -134,8 +130,6 @@ Sou do **Rio de Janeiro** e vivo na interseção entre **tecnologia e performanc
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-nbo3.vercel.app)
 
 <br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2ea043,50:1f6feb,100:0d1117&section=footer" alt="" />
 
 **Obrigado pela visita! Bora construir algo cria?** 🚀
 
